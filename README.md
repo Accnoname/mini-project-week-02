@@ -15,7 +15,7 @@ practice-fastapi/
 └── docker-compose.prod.yml  # Môi trường production
 ```
 
-Các lệnh Compose được chạy từ thư mục `practice-fastapi`.
+Chạy các lệnh Compose từ thư mục gốc của repo tuần 2 (`week-02` khi mở qua repo tổng).
 
 ## Chuẩn bị cấu hình
 
